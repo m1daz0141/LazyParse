@@ -28,14 +28,12 @@ HANDOFF.md
 *.pfx
 *.key
 
-# Legacy application and local JA overrides are not distributed.
 /OverParse/
 /OverParse.sln
 /FodyWeavers.xml
 /tools/OverParseCsv/
 /tools/combat_core/ja_exclusions.local.csv
 
-# Local portable settings, captures, builds and catalog investigations.
 /config/
 /logs/
 /Logs/
@@ -46,7 +44,6 @@ HANDOFF.md
 /QuestNames.csv
 /QuestCatalog.csv
 
-# Only the supplied root README is public documentation.
 *.md
 !/README.md
 limit-bin/

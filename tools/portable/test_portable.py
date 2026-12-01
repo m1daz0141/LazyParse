@@ -272,7 +272,9 @@ class PortableTests(unittest.TestCase):
     def test_first_start_preserves_edits_history_and_index_when_lowercasing_logs(self):
         with tempfile.TemporaryDirectory() as work:
             root = Path(work)
-            (root / 'Quests.csv').write_text('quest_id,name\n1,test\n')
+            seed = root / 'tools/combat_core/data/quests.csv'
+            seed.parent.mkdir(parents=True)
+            seed.write_text('quest_id,name\n1,test\n')
             (root / 'config').mkdir()
             edited = root / 'config/Quests.csv'
             edited.write_text('quest_id,name\n1,edited\n')

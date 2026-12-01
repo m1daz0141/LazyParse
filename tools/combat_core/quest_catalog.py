@@ -15,7 +15,7 @@ class QuestCatalog:
     @classmethod
     def load(cls, path=QUESTS_CSV):
         if Path(path) == QUESTS_CSV and not Path(path).exists():
-            path = BUNDLE / 'quests.csv'
+            path = BUNDLE / 'tools/combat_core/data/quests.csv'
         try:
             entries = {}
             with Path(path).open(encoding='utf-8-sig', newline='') as stream:

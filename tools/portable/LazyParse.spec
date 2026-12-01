@@ -17,7 +17,7 @@ version = VSVersionInfo(
         VarFileInfo([VarStruct('Translation', [0x411, 1200])])])
 resources = [
     ('tools/gui/assets/icon.png', 'tools/gui/assets'),
-    ('quests.csv', '.'),
+    ('tools/combat_core/data/quests.csv', 'tools/combat_core/data'),
     ('tools/attack_catalog/skills.csv', 'tools/attack_catalog'),
     ('tools/attack_catalog/skills_exclusions.csv', 'tools/attack_catalog'),
     ('tools/combat_core/data/ja_exclusions.csv', 'tools/combat_core/data'),

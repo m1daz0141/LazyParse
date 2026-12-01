@@ -37,7 +37,7 @@ def initialize():
                 temporary.rename(legacy_quests)
                 raise
     seeds = {
-        'quests.csv': BUNDLE / 'quests.csv',
+        'quests.csv': BUNDLE / 'tools/combat_core/data/quests.csv',
         'skills.csv': BUNDLE / 'tools/attack_catalog/skills.csv',
         'skills_exclusions.csv': BUNDLE / 'tools/attack_catalog/skills_exclusions.csv',
         'ja_exclusions.csv': BUNDLE / 'tools/combat_core/data/ja_exclusions.csv',

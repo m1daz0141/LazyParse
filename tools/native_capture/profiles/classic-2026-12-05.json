@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "id": "jp-classic-2026-12-05",
+  "classic_sha256": "42e3e86bea24fe4f920ec311fdde3d35a44a735922014e0c2852fb4d766db888",
+  "bridge_sha256": "7387d184e1a621eda812d228bd22dc34906e0ad3913e0f1c8d13506d3f01c9d4",
+  "expanded_classic_text_sha256": "130a363140a5b199b258449cdd7e9745470f27dd548dd31aa10e9941557fded5",
+  "expanded_bridge_text_sha256": "d5f4c001d1499a9e1554b87b95d14f7975046a806ad900753bc807d39cddaf22",
+  "layout": {
+    "callback_rva": "0xc62100",
+    "client_global_rva": "0x3ce9698",
+    "client_vtable_rva": "0x35a3740",
+    "network_vtable_rva": "0x35a3620",
+    "socket_vtable_rva": "0x35a36a0",
+    "listener_vtable_rva": "0x34bf9f0",
+    "listener_adapter_rva": "0x174920",
+    "damage_descriptor_rva": "0x387c2f0",
+    "required_image_size": "0x3ce96a0"
+  },
+  "validation": {
+    "method": "offline_decode_constructor_and_dispatcher_crosschecks",
+    "live_verified": false,
+    "packet_body_live_verified": false
+  }
+}

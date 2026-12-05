@@ -17,7 +17,8 @@ SUPPORTED_CLASSIC = 'b2a87ec9000caa7667677d22f51859c449f4bb686f10b876370be7b8612
 # checked offline; live validation is recorded separately in the native profile.
 SUPPORTED_CLASSICS = frozenset({SUPPORTED_CLASSIC,
     'b434e9e245a1ba02a71fefb360c5a25b6063b616a474da4ba0fca4867ad7f3e3',
-    'dd25110b8c1e7e788a4df5d329567bedd21cefcf5e87379ba0076ae055464f03'})
+    'dd25110b8c1e7e788a4df5d329567bedd21cefcf5e87379ba0076ae055464f03',
+    '42e3e86bea24fe4f920ec311fdde3d35a44a735922014e0c2852fb4d766db888'})
 RULE_VERSION = 15
 # Closed without a recognized clear notice: time ends at the last player hit.
 LAST_HIT_END_REASONS = frozenset({'left_quest_without_clear', 'clear_by_result'})

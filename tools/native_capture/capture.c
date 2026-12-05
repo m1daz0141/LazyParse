@@ -85,7 +85,6 @@ static DWORD wait_copiers(void);
 static DWORD attach_current(void);
 static DWORD verify_classic(void **target);
 static LONG64 counter(volatile LONG64 *p);
-#include "quest_catalog_capture.h"
 #include "identity_observer.h"
 
 #ifndef LAZYPARSE_PORTABLE
